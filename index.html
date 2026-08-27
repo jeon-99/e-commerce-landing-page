@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Sound | Minimalist Audio Gear</title>
+  <!-- Link to your CSS stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Top Announcement Bar -->
+  <div class="announcement">
+    <p>🎉 Special Offer: Use coupon code <strong>SAVE20</strong> for 20% off + Free Shipping!</p>
+  </div>
+
+  <!-- 2. Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">AURA<span>SOUND</span></div>
+    
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Shopping Cart Button -->
+    <div class="cart-box">
+      <button class="cart-button" id="cartBtn">
+        🛒 Cart (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <!-- 3. Hero Section (Welcome Banner) -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <span class="tag">New 2026 Edition</span>
+      <h1>Sound Designed for Pure Focus</h1>
+      <p>Experience crystal clear acoustic fidelity with active noise cancellation and 40-hour battery life.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-primary">Shop Now</a>
+        <a href="#features" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+    
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80" alt="Premium Wireless Headphones">
+    </div>
+  </section>
+
+  <!-- 4. Features Section -->
+  <section class="features" id="features">
+    <h2 class="section-title">Why Choose Aura?</h2>
+    
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔋</div>
+        <h3>40h Battery</h3>
+        <p>Listen for days without needing a single charge.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔇</div>
+        <h3>Active Noise Cancelling</h3>
+        <p>Silence distractions and immerse in your music.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🚚</div>
+        <h3>Free Global Shipping</h3>
+        <p>Fast delivery to your doorstep on all orders.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Featured Products Section -->
+  <section class="products" id="products">
+    <h2 class="section-title">Featured Collection</h2>
+    <p class="section-subtitle">Choose the perfect gear tailored to your daily lifestyle.</p>
+
+    <div class="product-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <span class="badge">Best Seller</span>
+        <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80" alt="Aura Wireless Pro Headphones">
+        <h3>Aura Wireless Pro</h3>
+        <p class="desc">Premium over-ear noise-canceling headphones.</p>
+        <div class="price-row">
+          <span class="price">$199.00</span>
+          <button class="add-btn" onclick="addToCart('Aura Wireless Pro', 199)">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <span class="badge new-badge">New</span>
+        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80" alt="Aura Air Pods">
+        <h3>Aura Air Pods</h3>
+        <p class="desc">Pocket-sized spatial audio wireless earbuds.</p>
+        <div class="price-row">
+          <span class="price">$129.00</span>
+          <button class="add-btn" onclick="addToCart('Aura Air Pods', 129)">Add to Cart</button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1541689592655-f5f52825a3b8?auto=format&fit=crop&w=600&q=80" alt="Aura Desk Audio Stand">
+        <h3>Aura Walnut Stand</h3>
+        <p class="desc">Handcrafted wooden headphone desk stand.</p>
+        <div class="price-row">
+          <span class="price">$49.00</span>
+          <button class="add-btn" onclick="addToCart('Aura Walnut Stand', 49)">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. Newsletter Sign-Up -->
+  <section class="newsletter" id="contact">
+    <h2>Get 10% Off Your First Order</h2>
+    <p>Join our newsletter for exclusive discounts and product updates.</p>
+    <form id="newsletterForm">
+      <input type="email" id="emailInput" placeholder="Enter your email address..." required>
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+    <p id="formMsg" class="form-msg"></p>
+  </section>
+
+  <!-- 7. Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Jeon. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Support</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Box -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Link to your JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
